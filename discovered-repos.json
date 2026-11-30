@@ -801,6 +801,42 @@
     "url": "https://github.com/laurentvandelle/boilerlift"
   },
   {
+    "description": "Paket template workflow n8n berbahasa Indonesia \u2014 6 workflow siap impor (radar bounty & testnet, bot Telegram AI, auto-posting X, ringkasan berita AI, pengingat harian, simpan ide ke Sheets). 2 workflow contoh gratis di repo ini; paket lengkap dijual terpisah.",
+    "language": "",
+    "name": "n8n-template-indonesia",
+    "pushedAt": "2026-11-24T13:56:01Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-11-25T14:42:00Z",
+    "url": "https://github.com/artan1234/n8n-template-indonesia"
+  },
+  {
+    "description": "Free, tested n8n workflows for contractors, property managers and agencies (Google Sheets + Gmail): missed-call text-back, review requests, invoice reminders and more.",
+    "language": "",
+    "name": "n8n-service-business-workflows",
+    "pushedAt": "2026-11-25T00:33:45Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-11-26T12:40:47Z",
+    "url": "https://github.com/clearlinelabs/n8n-service-business-workflows"
+  },
+  {
+    "description": "\ud83d\ude80 Production-ready n8n templates & JSON workflows featuring DeepSeek AI Agents, Flux Image Gen, WhatsApp bots, RAG pipelines, and automated lead generation.",
+    "language": "",
+    "name": "free-n8n-templates-and-workflows",
+    "pushedAt": "2026-09-17T10:01:25Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-09-17T10:05:05Z",
+    "url": "https://github.com/kai-ops999/free-n8n-templates-and-workflows"
+  },
+  {
+    "description": "Multi-agent AI marketing system built with n8n and Google Gemini: strategy, market intel, content, SEO, paid media, social, lead nurturing and performance agents.",
+    "language": "",
+    "name": "n8n-workflows",
+    "pushedAt": "2026-10-04T14:24:59Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-11-23T21:15:19Z",
+    "url": "https://github.com/abanoubgeorge20/n8n-workflows"
+  },
+  {
     "description": "Stay ahead of security risk by streamlining vulnerability triage end to end. This n8n workflow automation ingests Snyk findings, prioritizes issues, logs details in Airtable, creates Jira tickets and notifies teams in Slack. A practical n8n workflow template for faster remediation and security visibility.",
     "language": "",
     "name": "n8n-Automate-vulnerability-triage-from-Snyk-with-Jira-Slack-Airtable-integration",
