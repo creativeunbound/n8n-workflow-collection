@@ -324,6 +324,33 @@
     "url": "https://github.com/felixw-ctrl/n8n-ai-lead-triage"
   },
   {
+    "description": "An intelligent Telegram bot that automatically tracks your expenses by adding them to Google Sheets. Simply send a message or voice note with item details, and Yaso AI will organize everything in your spreadsheet with proper categorization.",
+    "language": "",
+    "name": "ai-expense-tracker",
+    "pushedAt": "2026-12-02T22:12:47Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-12-02T22:14:51Z",
+    "url": "https://github.com/yasoking/ai-expense-tracker"
+  },
+  {
+    "description": "Local-first n8n workflow manager with visual graph viewer, REST API, CLI, and multi-server sync",
+    "language": "Python",
+    "name": "n8n-workflow-manager",
+    "pushedAt": "2026-12-06T18:37:23Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-12-06T06:38:25Z",
+    "url": "https://github.com/open201miles/n8n-workflow-manager"
+  },
+  {
+    "description": "MCP server for n8n workflow management -- view, create, sync, and manage n8n workflows via AI assistants",
+    "language": "TypeScript",
+    "name": "n8n-manager-mcp",
+    "pushedAt": "2026-12-06T18:49:09Z",
+    "stargazersCount": 2,
+    "updatedAt": "2026-12-06T07:24:07Z",
+    "url": "https://github.com/open201miles/n8n-manager-mcp"
+  },
+  {
     "description": "n8n community node for NVIDIA NIM - Chat completions and image analysis with NVIDIA AI models",
     "language": "TypeScript",
     "name": "n8n-nodes-nvidia-nim",
@@ -835,6 +862,15 @@
     "stargazersCount": 1,
     "updatedAt": "2026-11-23T21:15:19Z",
     "url": "https://github.com/abanoubgeorge20/n8n-workflows"
+  },
+  {
+    "description": " Log Shield is a self-hosted SIEM and incident response automation. It normalizes authentication, firewall, and other logs for analysis and a configurable machine learning model. Alerts can carry MITRE ATTCK technique tags and support analyst-directed threat intelligence. High and critical alerts can trigger instant email notification on the phone.",
+    "language": "TypeScript",
+    "name": "Log-Shield---A-Log-Driven-Threat-Monitoring-and-Automated-Incident-Response",
+    "pushedAt": "2026-12-02T06:49:25Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-12-02T06:54:16Z",
+    "url": "https://github.com/Sho670/Log-Shield---A-Log-Driven-Threat-Monitoring-and-Automated-Incident-Response"
   },
   {
     "description": "Stay ahead of security risk by streamlining vulnerability triage end to end. This n8n workflow automation ingests Snyk findings, prioritizes issues, logs details in Airtable, creates Jira tickets and notifies teams in Slack. A practical n8n workflow template for faster remediation and security visibility.",
