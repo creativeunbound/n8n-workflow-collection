@@ -1,19 +1,19 @@
 # n8n Workflow Collection
 
-Automated collection of 896 n8n workflows from the official API and community GitHub repositories.
+Automated collection of 907 n8n workflows from the official API and community GitHub repositories.
 
-**Last Updated:** 2026-12-02 15:21 UTC
+**Last Updated:** 2026-12-08 09:08 UTC
 
 ## Collection Stats
 
-- **Total Workflows:** 896
-  - From n8n Official API: 33
+- **Total Workflows:** 907
+  - From n8n Official API: 44
   - From GitHub Repos: 863
 
 - **By Complexity:**
-  - Beginner (1-5 nodes): 261
-  - Intermediate (6-15 nodes): 325
-  - Advanced (16+ nodes): 310
+  - Beginner (1-5 nodes): 266
+  - Intermediate (6-15 nodes): 330
+  - Advanced (16+ nodes): 311
 
 ## Top Integrations
 
