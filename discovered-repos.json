@@ -144,6 +144,15 @@
     "url": "https://github.com/Borna-Etminan/n8n-Workflows"
   },
   {
+    "description": "25 CI-validated, production-ready n8n workflows (5x5): MCP Server & Client AI Agents, RAG, Content & Social, Sales/CRM, DevOps & GitHub, and Personal Ops \u2014 with Sticky Notes, zero secrets, and a validator/importer CLI.",
+    "language": "Python",
+    "name": "n8n-automations",
+    "pushedAt": "2026-12-13T19:54:20Z",
+    "stargazersCount": 4,
+    "updatedAt": "2026-12-13T20:42:48Z",
+    "url": "https://github.com/beydah/n8n-automations"
+  },
+  {
     "description": "An AI-powered personal assistant built with n8n that combines autonomous agents, vector memory, and real-time integrations. Manages your calendar, tasks, and personal knowledge through natural language via Telegram, with automated daily readiness reports based on recovery data. It contains a vast number of modular tools for implementation.",
     "language": "",
     "name": "n8n-workflows",
@@ -871,6 +880,24 @@
     "stargazersCount": 1,
     "updatedAt": "2026-12-02T06:54:16Z",
     "url": "https://github.com/Sho670/Log-Shield---A-Log-Driven-Threat-Monitoring-and-Automated-Incident-Response"
+  },
+  {
+    "description": "Free importable n8n workflow JSON templates for RAG HTML-to-Markdown & PII redaction, JSON-to-PDF invoices, and disposable email screening.",
+    "language": "",
+    "name": "n8n-rapidapi-workflow-templates",
+    "pushedAt": "2026-12-09T09:23:30Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-12-09T09:42:12Z",
+    "url": "https://github.com/bekimmaui104-droid/n8n-rapidapi-workflow-templates"
+  },
+  {
+    "description": "Runnable examples for Kunavo \u2014 Claude, GPT and media through one API; migration scripts, endpoint checks and n8n workflows",
+    "language": "Python",
+    "name": "kunavo-examples",
+    "pushedAt": "2026-12-13T18:56:56Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-12-13T12:44:24Z",
+    "url": "https://github.com/cooldk/kunavo-examples"
   },
   {
     "description": "Stay ahead of security risk by streamlining vulnerability triage end to end. This n8n workflow automation ingests Snyk findings, prioritizes issues, logs details in Airtable, creates Jira tickets and notifies teams in Slack. A practical n8n workflow template for faster remediation and security visibility.",
