@@ -2,7 +2,7 @@
 
 Automated collection of 907 n8n workflows from the official API and community GitHub repositories.
 
-**Last Updated:** 2026-12-22 05:04 UTC
+**Last Updated:** 2026-12-22 23:37 UTC
 
 ## Collection Stats
 
