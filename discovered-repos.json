@@ -63,6 +63,15 @@
     "url": "https://github.com/ScraperNode/awesome-n8n-templates"
   },
   {
+    "description": "Multimodal AI-powered customer support agent built with n8n, Telegram, OpenAI, RAG, PostgreSQL, and pgvector. Supports text, voice transcription, image analysis, document ingestion, semantic search, conversational memory, and automated customer support.",
+    "language": "HTML",
+    "name": "AI-Powered-Customer-Support-Agent",
+    "pushedAt": "2026-12-27T17:07:41Z",
+    "stargazersCount": 13,
+    "updatedAt": "2026-12-27T16:53:45Z",
+    "url": "https://github.com/abderrahmane-staili/AI-Powered-Customer-Support-Agent"
+  },
+  {
     "description": "End to end AI agent that generates cinematic ASMR style short videos using GPT-4, Seedance, Fal AI, and Blotato and uploads them automatically to TikTok, YouTube, Instagram, and more.",
     "language": "",
     "name": "Generate-AI-Viral-Videos-with-Seedance-and-Upload-to-TikTok-YouTube-Instagram",
@@ -153,6 +162,15 @@
     "url": "https://github.com/beydah/n8n-automations"
   },
   {
+    "description": "Batch-repurpose blog posts or YouTube videos into LinkedIn posts, X threads, and newsletter drafts using n8n, Google Sheets, and Gemini AI.",
+    "language": "",
+    "name": "ai-content-repurposing-hub",
+    "pushedAt": "2026-12-23T12:46:42Z",
+    "stargazersCount": 4,
+    "updatedAt": "2026-12-24T09:42:24Z",
+    "url": "https://github.com/kouflowautomations/ai-content-repurposing-hub"
+  },
+  {
     "description": "An AI-powered personal assistant built with n8n that combines autonomous agents, vector memory, and real-time integrations. Manages your calendar, tasks, and personal knowledge through natural language via Telegram, with automated daily readiness reports based on recovery data. It contains a vast number of modular tools for implementation.",
     "language": "",
     "name": "n8n-workflows",
@@ -214,6 +232,15 @@
     "stargazersCount": 3,
     "updatedAt": "2026-10-22T11:39:17Z",
     "url": "https://github.com/brianmurutu/N8N-SUPER-TEMPLATES"
+  },
+  {
+    "description": "1,000 free n8n workflow templates (JSON), ready to import: Telegram, Google Sheets, Slack, Gmail, GitHub, Notion, HubSpot, Shopify, OpenAI and 100+ apps. MIT licensed.",
+    "language": "",
+    "name": "n8n-ai-automation-hub",
+    "pushedAt": "2026-12-23T10:00:32Z",
+    "stargazersCount": 3,
+    "updatedAt": "2026-12-23T10:00:36Z",
+    "url": "https://github.com/ShayanMeidanshahi/n8n-ai-automation-hub"
   },
   {
     "description": "42 n8n workflows connecting Craft docs with AI, RAG, analytics, and more",
@@ -907,6 +934,24 @@
     "stargazersCount": 1,
     "updatedAt": "2026-12-20T09:34:49Z",
     "url": "https://github.com/Sohaib-Khattak/khattak-automation-hub"
+  },
+  {
+    "description": "Find leads with Google Maps, review AI-written drafts in Gmail, and stop follow-ups on reply. Built with n8n, Google Sheets and PostgreSQL, with Ollama or NVIDIA for writing and optional Brevo delivery.",
+    "language": "JavaScript",
+    "name": "outreach-os-crm",
+    "pushedAt": "2026-12-21T23:06:56Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-12-22T00:20:17Z",
+    "url": "https://github.com/yahyanaim/outreach-os-crm"
+  },
+  {
+    "description": "Can your n8n AI agent read another customer's chat history? Check session keys locally, replay a real isolation test, and compare selective repairs.",
+    "language": "Python",
+    "name": "ForkManta",
+    "pushedAt": "2026-12-27T16:47:14Z",
+    "stargazersCount": 1,
+    "updatedAt": "2026-12-27T15:21:03Z",
+    "url": "https://github.com/Abreezey/ForkManta"
   },
   {
     "description": "Stay ahead of security risk by streamlining vulnerability triage end to end. This n8n workflow automation ingests Snyk findings, prioritizes issues, logs details in Airtable, creates Jira tickets and notifies teams in Slack. A practical n8n workflow template for faster remediation and security visibility.",
